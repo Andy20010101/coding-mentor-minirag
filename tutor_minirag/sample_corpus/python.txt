@@ -1,0 +1,2 @@
+Python list comprehension is a concise way to create lists.
+It can replace for-loops in many cases and improves readability.

@@ -1,0 +1,2 @@
+Docker packages software into containers.
+Containers help reproducibility across environments.
